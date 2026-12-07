@@ -1,0 +1,10 @@
+node_modules/
+dist/
+_site/
+python-backup.tar.gz
+__pycache__/
+.DS_Store
+.claude/
+.impeccable/
+.code-review-graph/
+before-removing-rng-compare-cost.tar.gz

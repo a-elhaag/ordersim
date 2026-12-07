@@ -1,0 +1,130 @@
+{
+  "seed": 42,
+  "generator": "lcg",
+  "run_length": 480,
+  "warmup": 0,
+  "replications": 10,
+  "interarrival": {
+    "type": "table",
+    "table": [
+      [
+        1,
+        0.25
+      ],
+      [
+        2,
+        0.4
+      ],
+      [
+        3,
+        0.2
+      ],
+      [
+        4,
+        0.15
+      ]
+    ]
+  },
+  "tiers": [
+    {
+      "name": "web",
+      "servers": 2,
+      "service": {
+        "type": "table",
+        "table": [
+          [
+            1,
+            0.3
+          ],
+          [
+            2,
+            0.5
+          ],
+          [
+            3,
+            0.2
+          ]
+        ]
+      }
+    },
+    {
+      "name": "app",
+      "servers": 3,
+      "service": {
+        "type": "table",
+        "table": [
+          [
+            3,
+            0.3
+          ],
+          [
+            4,
+            0.4
+          ],
+          [
+            5,
+            0.3
+          ]
+        ]
+      }
+    },
+    {
+      "name": "db",
+      "servers": 1,
+      "service": {
+        "type": "table",
+        "table": [
+          [
+            1,
+            0.6
+          ],
+          [
+            2,
+            0.4
+          ]
+        ]
+      }
+    }
+  ],
+  "demand": {
+    "type": "table",
+    "table": [
+      [
+        1,
+        0.6
+      ],
+      [
+        2,
+        0.3
+      ],
+      [
+        3,
+        0.1
+      ]
+    ]
+  },
+  "inventory": {
+    "target": 50,
+    "period": 60,
+    "lead_time": {
+      "type": "table",
+      "table": [
+        [
+          10,
+          0.3
+        ],
+        [
+          20,
+          0.5
+        ],
+        [
+          30,
+          0.2
+        ]
+      ]
+    },
+    "order_cost": 50,
+    "holding_cost": 0.1,
+    "shortage_cost": 1
+  }
+}

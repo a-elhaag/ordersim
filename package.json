@@ -1,0 +1,15 @@
+{
+  "name": "ordersim",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test \"tests/*.test.ts\"",
+    "sim": "node src/cli.ts",
+    "serve": "tsc && node serve.js"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
