@@ -7,7 +7,8 @@
     "build": "tsc",
     "test": "node --test \"tests/*.test.ts\"",
     "sim": "node src/cli.ts",
-    "serve": "tsc && node serve.js"
+    "serve": "tsc && node serve.js",
+    "start": "tsc && node serve.js"
   },
   "devDependencies": {
     "typescript": "^7.0.2"

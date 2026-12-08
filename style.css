@@ -2,6 +2,8 @@
 [hidden] { display: none !important; }
 body { margin: 0; font: 14px/1.5 system-ui, sans-serif; color: #3a352f; background: #faf6ef; }
 header { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; padding: 12px 24px; }
+footer { padding: 16px 24px; color: #57534e; font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 24px; }
+footer p { margin: 0; }
 nav { display: flex; gap: 4px; }
 h1 { margin: 0; font-size: 22px; font-weight: 600; }
 h1 span { color: #57534e; }
